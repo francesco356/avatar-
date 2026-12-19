@@ -1,0 +1,6 @@
+{
+  "name": "AmicoVivo",
+  "description": "Assistente avatar interattivo per Android e accessibilità: comandi vocali, guida passo-passo, scanner permessi con consenso a 3 pulsanti, blocco transazioni e controllo remoto famiglia.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
